@@ -1,0 +1,64 @@
+# Package file manifest
+
+Application version: 0.2.0 (development build)
+
+Total files: 58
+
+- `.htaccess`
+- `CHANGELOG.md`
+- `CONTINUATION.md`
+- `README.md`
+- `app/.htaccess`
+- `app/Core/Audit.php`
+- `app/Core/Database.php`
+- `app/Core/Helpers.php`
+- `app/Core/Router.php`
+- `app/Core/Security.php`
+- `app/Core/View.php`
+- `app/Services/AssessmentService.php`
+- `app/Views/assessment_create.php`
+- `app/Views/assessments.php`
+- `app/Views/attendance.php`
+- `app/Views/audit.php`
+- `app/Views/dashboard.php`
+- `app/Views/form.php`
+- `app/Views/guardian_links.php`
+- `app/Views/layout.php`
+- `app/Views/list.php`
+- `app/Views/login.php`
+- `app/Views/marks.php`
+- `app/Views/not_found.php`
+- `app/Views/plans.php`
+- `app/Views/platform_school_form.php`
+- `app/Views/platform_schools.php`
+- `app/Views/portal.php`
+- `app/Views/portal_report.php`
+- `app/Views/report_snapshot.php`
+- `app/Views/reports.php`
+- `app/Views/settings.php`
+- `app/Views/subscriptions.php`
+- `config/.htaccess`
+- `config/app.php`
+- `database/.htaccess`
+- `database/migrations/001_initial_schema.sql`
+- `database/migrations/002_guardian_portal_links.sql`
+- `database/schema.sql`
+- `docs/.htaccess`
+- `docs/ACCEPTANCE_REPORT.md`
+- `docs/ADMIN_GUIDE.md`
+- `docs/DEPLOYMENT_GUIDE.md`
+- `docs/PACKAGE_MANIFEST.md`
+- `index.php`
+- `install.php`
+- `public/.htaccess`
+- `public/assets/css/app.css`
+- `public/assets/js/app.js`
+- `public/index.php`
+- `public/uploads/.htaccess`
+- `storage/.gitkeep`
+- `storage/.htaccess`
+- `tests/.htaccess`
+- `tests/MANUAL_QA.md`
+- `tests/assessment_rules_test.php`
+- `tests/php_syntax_check.bat`
+- `tests/run_static_checks.php`
